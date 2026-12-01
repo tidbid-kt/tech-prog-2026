@@ -56,8 +56,7 @@
 # Практика
 
 > Если вы пишете не на Java, эта же практика есть на других
->
-языках: [Python](practice/python.md), [C++](practice/cpp.md), [Go](practice/go.md), [C#](practice/csharp.md), [Kotlin](practice/kotlin.md), [TypeScript](practice/typescript.md).
+> языках: [Python](practice/python.md), [C++](practice/cpp.md), [Go](practice/go.md), [C#](practice/csharp.md), [Kotlin](practice/kotlin.md), [TypeScript](practice/typescript.md).
 
 В этой лабе мы продолжим развивать игру из прошлой лабы.
 
